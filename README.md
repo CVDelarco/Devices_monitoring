@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -43,6 +44,10 @@ add
 untracked
 hamal lock
 
+=======
+# Devices_monitoring
+Page for monitoring devices
+>>>>>>> 6ec147da37b5eef39e6b77c950c15eab3aa90d50
 =======
 # Devices_monitoring
 Page for monitoring devices
